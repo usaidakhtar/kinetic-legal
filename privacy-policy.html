@@ -16,7 +16,7 @@
     <nav><a href="privacy-policy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a><a href="delete-account.html">Delete Account</a></nav>
 
     <h1>Privacy Policy</h1>
-    <p class="meta">Kinetic AI · Last updated: December 5, 2026</p>
+    <p class="meta">Kinetic AI · Last updated: December 13, 2026</p>
 
     <p>Kinetic AI (“the App”) is developed by Al Khaki Dev (“we”, “us”). This policy explains what information we collect, how we use it, and the choices you have. By using the App, you agree to this policy.</p>
 
@@ -25,7 +25,8 @@
         <li><b>Account information:</b> your name and email address, provided by your Google account when you sign in (via Firebase Authentication).</li>
         <li><b>Audio and video files:</b> files you select in the App to generate transcripts and captions.</li>
         <li><b>Content you create:</b> transcripts, caption projects, and settings, which may be stored in our database (Firebase Firestore) and linked to your account.</li>
-        <li><b>Technical data:</b> device model, operating system version, and an app installation identifier, processed by Google and Firebase services so the App can run. Like any internet request, calls to Firebase, Groq, Google and Google Fonts also reveal your IP address to those services. We do not use third-party analytics or advertising SDKs.</li>
+        <li><b>Technical data:</b> device model, operating system version, and an app installation identifier, processed by Google and Firebase services so the App can run. Like any internet request, calls to Firebase, Groq, Google, Google Fonts, GitHub / jsDelivr (font files), Gravatar and UI Avatars (profile picture) also reveal your IP address to those services.</li>
+        <li><b>Notification data:</b> to send you push notifications about new templates and announcements, Firebase Cloud Messaging uses an app installation identifier / push token. You can turn notifications off in your device settings.</li>
         <li><b>Purchase information:</b> if you subscribe to Pro, the purchase is handled by Google Play Billing. We receive confirmation of your subscription status, not your payment card details.</li>
     </ul>
 
@@ -34,6 +35,8 @@
         <li>To transcribe your audio and create animated captions</li>
         <li>To manage your account and sign-in</li>
         <li>To provide Pro features and verify subscriptions</li>
+        
+        <li>To send notifications about new templates and announcements</li>
         <li>To fix errors and improve the App</li>
         <li>To respond to support requests</li>
     </ul>
@@ -51,8 +54,12 @@
         <li>Groq (AI transcription): <a href="https://groq.com/privacy-policy">groq.com/privacy-policy</a></li>
         <li>Google Gemini API, when Gemini is the selected transcription engine: <a href="https://policies.google.com/privacy">policies.google.com/privacy</a></li>
         <li>Google Fonts (the App downloads fonts you choose from Google Fonts; Google receives your IP address with each request): <a href="https://developers.google.com/fonts/faq/privacy">developers.google.com/fonts/faq/privacy</a></li>
-        <li>Gravatar and ui-avatars.com (only if your Google account has no profile photo: a default avatar image is loaded using a hash of your email address or your display name): <a href="https://automattic.com/privacy/">automattic.com/privacy</a> and <a href="https://ui-avatars.com">ui-avatars.com</a></li>
         <li>Google Play Billing (purchases and subscriptions)</li>
+        
+        <li>Firebase Cloud Messaging (push notifications): policies.google.com/privacy</li>
+        <li>Gravatar and UI Avatars (profile picture): when you are signed in, the App requests your profile picture from Gravatar using a one-way hash of your email address, with a generated picture from UI Avatars (which receives your display name) as the fallback: automattic.com/privacy</li>
+        <li>GitHub and jsDelivr (font files and the font list): github.com/site/privacy</li>
+        <li>Google ML Kit, running on your device through Google Play services (the background-remover tool processes your image on the device)</li>
     </ul>
     <p>We do not sell your personal data.</p>
 
